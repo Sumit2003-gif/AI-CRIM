@@ -1,0 +1,16 @@
+# API Keys and Secrets
+.env
+
+# Python Virtual Environment
+venv/
+__pycache__/
+*.pyc
+
+# Node Modules (Frontend)
+node_modules/
+dist/
+build/
+
+# IDE Settings
+.vscode/
+.idea/
